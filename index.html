@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101e32">
+  <meta name="description" content="Lumen League iPhone版のダウンロード。オフラインで遊べる5対5 MOBA。">
+  <title>Lumen League — ダウンロード</title>
+  <link rel="icon" href="icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Lumen League ダウンロードトップ">
+      <span class="mark" aria-hidden="true">L</span><span>LUMEN <b>LEAGUE</b></span>
+    </a>
+    <nav aria-label="ページ内ナビゲーション">
+      <a href="#download">ダウンロード</a>
+      <a href="#install">インストール方法</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> OFFLINE · 5 VS 5 · iPHONE</p>
+        <h1 id="page-title">戦場は、<br><span>いつでもここに。</span></h1>
+        <p class="intro">仲間はCPU、戦いは本格派。通信なしで遊べる、オリジナルの5対5 MOBA。</p>
+        <p class="prelaunch">公開準備中です。配布開始後、このページからIPAをダウンロードできます。</p>
+        <a class="store-link" href="https://github.com/tecsoc/lumen-league-distribution/releases">公開状況を見る <span aria-hidden="true">↗</span></a>
+        <p class="tiny-note">iOS版はご自身のApple Accountで再署名してインストールします。</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="crest"><span>LL</span><i></i></div>
+        <span class="spark spark-a">✳</span><span class="spark spark-b">✦</span>
+        <span class="art-label">NO SIGNAL<br>NO PROBLEM</span>
+      </div>
+    </section>
+
+    <section class="release-card prelaunch-card" aria-labelledby="release-title"><p class="eyebrow">RELEASE STATUS</p><h2 id="release-title">iPhone版は公開準備中</h2><p>バージョンとダウンロードファイルは、正式公開後に表示します。</p><a href="https://github.com/tecsoc/lumen-league-distribution/releases">GitHub Releases を見る</a></section>
+
+    <section class="install-section" id="install" aria-labelledby="install-title">
+      <div class="section-heading"><p class="eyebrow">GETTING STARTED</p><h2 id="install-title">初回導入から更新まで。</h2><p class="section-intro">iPhone版は、SideStoreがApple Accountで再署名してインストールします。最初の設定にPCが必要です。</p></div>
+
+      <ol class="guide-steps">
+        <li class="guide-step">
+          <div class="guide-number" aria-hidden="true">01</div>
+          <div><h3>PCでiLoaderを準備する</h3>
+            <p>Mac、Windows、LinuxなどのPCに、公式のiLoaderを入れます。iPhoneをUSBで接続し、画面に確認が出たら「このコンピュータを信頼」を選んでパスコードを入力します。</p>
+            <p>SideStoreへのログインには、ご自身のApple Accountを使います。有料のApple Developer登録は不要です。Apple Accountのパスワードや確認コードをこのサイトに入力したり、ペアリングファイルをこのサイトへアップロードしたりすることはありません。</p>
+            <a href="https://docs.sidestore.io/docs/installation/prerequisites.html">対応PC・iLoaderの準備（公式） <span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="guide-step">
+          <div class="guide-number" aria-hidden="true">02</div>
+          <div><h3>iLoaderからSideStoreを入れる</h3>
+            <p>PCのiLoaderでApple Accountにサインインし、接続したiPhoneを選んで「Install SideStore (Stable)」を実行します。端末に登録したApple Accountと同じでなくても構いません。あとでSideStoreにサインインするときは、ここで使ったAccountを使います。</p>
+            <a href="https://docs.sidestore.io/docs/installation/install.html">SideStoreの公式インストール手順 <span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="guide-step">
+          <div class="guide-number" aria-hidden="true">03</div>
+          <div><h3>iPhoneで信頼設定をする</h3>
+            <p>iPhoneの「設定」→「一般」→「VPNとデバイス管理」を開き、「デベロッパApp」に表示されたAccountを信頼します。iOSが「開発者モード」を求めた場合は、「設定」→「プライバシーとセキュリティ」で有効にしてください。端末が再起動したら、画面の確認に従って有効化を完了します。</p>
+          </div>
+        </li>
+        <li class="guide-step">
+          <div class="guide-number" aria-hidden="true">04</div>
+          <div><h3>LocalDevVPNとSideStoreを初期設定する</h3>
+            <p>iPhoneにLocalDevVPNを用意し、Wi-Fiに接続してVPNをオンにします。モバイル回線だけではアプリのインストール・更新・再署名はできません。SideStoreを開き、iLoaderで使ったApple Accountにサインインします。</p>
+            <p>最初に「My Apps」を開いてSideStoreの「7 DAYS」をタップし、SideStore自身を更新してください。初回更新が終わるまでは、ほかのアプリを追加しないでください。</p>
+            <a href="https://docs.sidestore.io/docs/installation/prerequisites.html">Wi-Fi・LocalDevVPNの要件（公式） <span aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="guide-step">
+          <div class="guide-number" aria-hidden="true">05</div>
+          <div><h3>Lumen Leagueをインストールする</h3>
+            <p>配布開始後は、SideStoreを設定したiPhoneでこのページを開き、表示されるインストール方法を選びます。</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="update-panel" aria-labelledby="update-title">
+        <p class="eyebrow">TWO DIFFERENT UPDATES</p><h3 id="update-title">ゲームの更新と、7日ごとの再署名</h3>
+        <div class="update-grid">
+          <div><h4>新しいゲーム版を入れる</h4><p>配布ソースを追加すると、SideStore内でLumen Leagueの新しい版を確認できます。下のリンクをiPhoneで開き、SideStoreにソースを追加してください。新しい版が表示されたら、更新ボタンをタップしてインストールします。自動でバージョンが切り替わるわけではありません。</p></div>
+          <div><h4>インストール済みアプリを使い続ける</h4><p>無料の個人用署名は通常7日で期限が切れます。期限が来る前にWi-FiとLocalDevVPNを有効にし、SideStoreの「My Apps」でSideStoreとLumen Leagueの「7 DAYS」カウンターをそれぞれタップして手動更新してください。SideStoreはバックグラウンド更新を試みますが、完了を保証できないため、残り日数を確認して手動更新してください。</p></div>
+        </div>
+      </div>
+      <p class="source-line"><span>配布開始後、SideStoreの配布ソースを追加できます。</span><span>SideStoreを設定済みのiPhoneで開いてください。</span></p>
+      <aside class="notice"><span class="notice-icon" aria-hidden="true">i</span><p>ゲーム本編はオフラインで遊べます。ダウンロード、インストール、新しい版の取得、7日ごとの再署名にはインターネット接続が必要です。</p></aside>
+
+      <details class="recovery">
+        <summary>SideStoreやアプリが開かない・期限が切れたとき</summary>
+        <ol>
+          <li>Wi-Fiに接続し、LocalDevVPNがオンになっていることを確認します。モバイル回線だけでは更新できません。</li>
+          <li>SideStoreを開ける場合は「My Apps」で期限が近いアプリを手動更新します。Lumen Leagueの更新に失敗する場合は、削除せずに同じアプリのIPAをSideStoreから入れ直してください。先に削除するとゲームデータが消えることがあります。</li>
+          <li>SideStore自体が期限切れで開かない場合は、PCのiLoaderを使い、初回と同じApple AccountでSideStoreを入れ直します。iPhone側で再び信頼設定を行い、LocalDevVPNをオンにしたあと、ほかのアプリより先にSideStoreを更新します。必要なら同じアプリのIPAを入れ直します。</li>
+          <li>接続・更新の失敗が続く場合、iOS更新や端末リセットのあとでペアリングファイルが使えなくなっていることがあります。iLoaderでペアリングファイルを置き直す公式手順を確認してください。</li>
+        </ol>
+        <p class="recovery-links"><a href="https://docs.sidestore.io/docs/advanced/pairing-file">ペアリングファイルの復旧（公式） <span aria-hidden="true">↗</span></a>　<a href="https://docs.sidestore.io/docs/faq.html">SideStore公式FAQ <span aria-hidden="true">↗</span></a></p>
+      </details>
+    </section>
+
+    <section class="platform-card" aria-label="Android版の状況">
+      <span class="platform-icon" aria-hidden="true">A</span><div><h2>Android版</h2><p>準備中です。公開時はこちらでお知らせします。</p></div><span class="coming">COMING SOON</span>
+    </section>
+  </main>
+
+  <footer><a class="wordmark footer-mark" href="#top"><span class="mark" aria-hidden="true">L</span><span>LUMEN <b>LEAGUE</b></span></a><p>オフラインで、戦略を楽しもう。</p><a href="https://github.com/tecsoc/lumen-league-distribution/releases">リリース一覧</a></footer>
+</body>
+</html>
