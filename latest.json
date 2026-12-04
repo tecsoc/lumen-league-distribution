@@ -1,4 +1,12 @@
 {
-  "status": "unreleased",
-  "download_available": false
+  "version": "0.1.0",
+  "build": 1,
+  "date": "2026-12-04T12:48:50Z",
+  "filename": "LumenLeague.ipa",
+  "download_url": "https://github.com/tecsoc/lumen-league-distribution/releases/download/v0.1.0/LumenLeague.ipa",
+  "size": 32331646,
+  "sha256": "96d454831b4be50c34114ae64923cbbb0d3c031ea2c00281190c21c47013d480",
+  "bundle_identifier": "jp.tecsoc.lumenleague",
+  "minimum_ios_version": "17.0",
+  "source_sha": "149429269db3fd407e0ee4ae8c5c18822e28c918"
 }

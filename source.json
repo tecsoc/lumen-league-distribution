@@ -1,5 +1,30 @@
 {
   "name": "Lumen League",
   "identifier": "jp.tecsoc.lumenleague.source",
-  "apps": []
+  "apps": [
+    {
+      "name": "Lumen League",
+      "bundleIdentifier": "jp.tecsoc.lumenleague",
+      "developerName": "tecsoc",
+      "subtitle": "オフライン5対5 MOBA",
+      "localizedDescription": "プレイヤー1人と味方CPU4人で、敵チームと戦うオフラインMOBAです。",
+      "iconURL": "https://tecsoc.github.io/lumen-league-distribution/icon.png",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-04T12:48:50Z",
+          "localizedDescription": "Lumen League のアップデートです。",
+          "downloadURL": "https://github.com/tecsoc/lumen-league-distribution/releases/download/v0.1.0/LumenLeague.ipa",
+          "size": 32331646,
+          "sha256": "96d454831b4be50c34114ae64923cbbb0d3c031ea2c00281190c21c47013d480",
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ]
 }

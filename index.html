@@ -28,8 +28,8 @@
         <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> OFFLINE · 5 VS 5 · iPHONE</p>
         <h1 id="page-title">戦場は、<br><span>いつでもここに。</span></h1>
         <p class="intro">仲間はCPU、戦いは本格派。通信なしで遊べる、オリジナルの5対5 MOBA。</p>
-        <p class="prelaunch">公開準備中です。配布開始後、このページからIPAをダウンロードできます。</p>
-        <a class="store-link" href="https://github.com/tecsoc/lumen-league-distribution/releases">公開状況を見る <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary" href="https://github.com/tecsoc/lumen-league-distribution/releases/download/v0.1.0/LumenLeague.ipa" id="download" download>IPAをダウンロード <span aria-hidden="true">↓</span></a>
+        <a class="store-link" href="sidestore://install?url=https%3A%2F%2Fgithub.com%2Ftecsoc%2Flumen-league-distribution%2Freleases%2Fdownload%2Fv0.1.0%2FLumenLeague.ipa">SideStoreでインストール <span aria-hidden="true">↗</span></a>
         <p class="tiny-note">iOS版はご自身のApple Accountで再署名してインストールします。</p>
       </div>
       <div class="hero-art" aria-hidden="true">
@@ -40,7 +40,23 @@
       </div>
     </section>
 
-    <section class="release-card prelaunch-card" aria-labelledby="release-title"><p class="eyebrow">RELEASE STATUS</p><h2 id="release-title">iPhone版は公開準備中</h2><p>バージョンとダウンロードファイルは、正式公開後に表示します。</p><a href="https://github.com/tecsoc/lumen-league-distribution/releases">GitHub Releases を見る</a></section>
+    <section class="release-card" aria-labelledby="release-title">
+      <div class="release-head">
+        <div><p class="eyebrow">LATEST RELEASE</p><h2 id="release-title">iPhone版 <span>v0.1.0</span></h2></div>
+        <span class="build-tag">BUILD 1</span>
+      </div>
+      <dl class="release-meta">
+        <div><dt>公開日</dt><dd>2026-12-04</dd></div>
+        <div><dt>ファイルサイズ</dt><dd>30.8 MB</dd></div>
+        <div><dt>対応OS</dt><dd>iOS 17.0 以降</dd></div>
+      </dl>
+      <div class="hash-row">
+        <div><span class="hash-label">SHA-256</span><code id="sha-value">96d454831b4be50c34114ae64923cbbb0d3c031ea2c00281190c21c47013d480</code></div>
+        <button type="button" id="copy-hash" class="copy-button" aria-label="SHA-256をコピー">コピー</button>
+      </div>
+      <p class="copy-status" id="copy-status" aria-live="polite"></p>
+      <p class="verify-note">ダウンロード後、必要に応じて上のSHA-256値でファイルを確認できます。</p>
+    </section>
 
     <section class="install-section" id="install" aria-labelledby="install-title">
       <div class="section-heading"><p class="eyebrow">GETTING STARTED</p><h2 id="install-title">初回導入から更新まで。</h2><p class="section-intro">iPhone版は、SideStoreがApple Accountで再署名してインストールします。最初の設定にPCが必要です。</p></div>
@@ -78,7 +94,7 @@
         <li class="guide-step">
           <div class="guide-number" aria-hidden="true">05</div>
           <div><h3>Lumen Leagueをインストールする</h3>
-            <p>配布開始後は、SideStoreを設定したiPhoneでこのページを開き、表示されるインストール方法を選びます。</p>
+            <p>SideStoreを設定したiPhoneでこのページを開き、「SideStoreでインストール」をタップします。リンクで開けない場合は「IPAをダウンロード」し、SideStoreの「＋」からIPAを選んでください。インストール時もWi-FiとLocalDevVPNを使います。</p>
           </div>
         </li>
       </ol>
@@ -90,7 +106,7 @@
           <div><h4>インストール済みアプリを使い続ける</h4><p>無料の個人用署名は通常7日で期限が切れます。期限が来る前にWi-FiとLocalDevVPNを有効にし、SideStoreの「My Apps」でSideStoreとLumen Leagueの「7 DAYS」カウンターをそれぞれタップして手動更新してください。SideStoreはバックグラウンド更新を試みますが、完了を保証できないため、残り日数を確認して手動更新してください。</p></div>
         </div>
       </div>
-      <p class="source-line"><span>配布開始後、SideStoreの配布ソースを追加できます。</span><span>SideStoreを設定済みのiPhoneで開いてください。</span></p>
+      <p class="source-line"><a href="sidestore://source?url=https%3A%2F%2Ftecsoc.github.io%2Flumen-league-distribution%2Fsource.json">SideStoreに配布ソースを追加する <span aria-hidden="true">↗</span></a><span>SideStoreを設定済みのiPhoneで開いてください。</span></p>
       <aside class="notice"><span class="notice-icon" aria-hidden="true">i</span><p>ゲーム本編はオフラインで遊べます。ダウンロード、インストール、新しい版の取得、7日ごとの再署名にはインターネット接続が必要です。</p></aside>
 
       <details class="recovery">
