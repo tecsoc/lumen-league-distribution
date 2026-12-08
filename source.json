@@ -15,6 +15,16 @@
       },
       "versions": [
         {
+          "version": "1.0.0",
+          "buildVersion": "2",
+          "date": "2026-12-08T13:52:06Z",
+          "localizedDescription": "Lumen League のアップデートです。",
+          "downloadURL": "https://github.com/tecsoc/lumen-league-distribution/releases/download/v1.0.0/LumenLeague.ipa",
+          "size": 32416504,
+          "sha256": "5b76fb0911d603c3d023612678eb5c5aa0c6cf5cd54f70898329d3fc0861f9c1",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-04T12:48:50Z",
