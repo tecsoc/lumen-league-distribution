@@ -59,7 +59,7 @@
     </section>
 
     <section class="install-section" id="install" aria-labelledby="install-title">
-      <div class="section-heading"><p class="eyebrow">GETTING STARTED</p><h2 id="install-title">PCからiPhoneへ。更新もこの手順で。</h2><p class="section-intro">iPhoneへの初回導入と7日ごとの署名更新にはMacまたはWindowsのPCを使います。SideloadlyはiOS 26でも利用できます。ゲームの対応OSは上の「対応OS」欄をご確認ください。Apple Accountの国・地域を変更したり、VPNアプリを用意したりする必要はありません。</p></div>
+      <div class="section-heading"><p class="eyebrow">GETTING STARTED</p><h2 id="install-title">PCからiPhoneへ。更新もこの手順で。</h2><p class="section-intro">iPhoneへの初回導入と7日ごとの署名更新にはMacまたはWindowsのPCを使います。SideloadlyはiOS 26でも利用できます。ゲームの対応OSは上の「対応OS」欄をご確認ください。Apple Accountの国・地域を変更したり、VPNアプリを用意したりする必要はありません。</p><p><a href="#update">インストール済みの方は更新手順へ</a></p></div>
 
       <ol class="guide-steps">
         <li class="guide-step">
@@ -103,10 +103,19 @@
         </li>
       </ol>
 
-      <div class="update-panel" aria-labelledby="update-title">
+      <div class="update-panel" id="update" aria-labelledby="update-title">
         <p class="eyebrow">TWO DIFFERENT UPDATES</p><h3 id="update-title">ゲーム更新と7日ごとの署名更新</h3>
         <div class="update-grid">
-          <div><h4>新しいゲーム版を入れる</h4><p>上部から新しいIPAをダウンロードし、Sideloadlyで接続したiPhoneへインストールします。同じApple Account・同じアプリ（bundle ID）で既存アプリの上に更新すれば、アプリ内データを引き継げます。更新時はアプリを削除せず、Sideloadlyで上書きしてください。</p></div>
+          <div><h4>新しいゲーム版を入れる</h4><p>上部から新しいIPAをダウンロードし、Sideloadlyで接続したiPhoneへインストールします。更新通知はこの配布ページを開くだけで、自動インストールはしません。通知をiPhoneで開いた場合は、同じページをMacまたはWindowsのPCで開いてIPAを保存してください。</p>
+            <ol class="update-steps">
+              <li>iPhoneのロックを解除し、USBでPCに接続します。「このコンピュータを信頼」と表示された場合は「信頼」をタップします。</li>
+              <li>Sideloadlyで接続したiPhoneを選び、上部から新しいIPAをダウンロードします。</li>
+              <li>SideloadlyのIPA欄に新しいIPAを読み込み、ファイル名を確認します。</li>
+              <li>同じApple Account・同じアプリ（bundle ID）のまま「Start」を押します。パスワードや確認コードを求められた場合は、初回と同じ手順で入力します。</li>
+              <li>Sideloadlyに完了表示が出たら、iPhoneでゲームを開きます。新しいIPAで既存アプリを上書き更新すれば、ゲームデータを引き継げます。</li>
+            </ol>
+            <p>更新時にアプリをアンインストールしたり、アプリ内データを消去したりしないでください。署名やアプリが一致しないなどのエラーが出た場合は、削除で解決しようとせず、そのまま中止してください。</p>
+          </div>
           <div><h4>7日ごとに署名を更新する</h4><p>無料Apple Accountの署名は通常7日で期限切れになります。SideloadlyのAutomatic Refreshを有効にし、自動更新用daemonをPCに入れて起動してください。初回はUSBでiPhoneを接続し、MacはFinderの「Wi-Fi経由でこのiPhoneを表示」を、WindowsはiTunesの端末画面の「Wi-Fi経由でこのiPhoneと同期」を有効にします。PCをスリープさせずdaemonを起動しておき、PCとiPhoneが同じWi-Fiにつながっている間に自動更新できます。</p><p>Wi-Fiで更新されない場合は、iPhoneのロックを解除してUSBでPCに接続し、Sideloadlyで同じApple Account・同じアプリの署名を更新してください。自動更新はPCの状態などにより行われない場合があります。</p></div>
         </div>
       </div>
