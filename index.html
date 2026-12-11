@@ -68,6 +68,16 @@
             <p><a href="https://sideloadly.io/" target="_blank" rel="noopener noreferrer">Sideloadly公式サイト</a>から、無料のMacまたはWindows用アプリをダウンロードしてインストールします。Windowsでは、公式案内に従って<a href="https://www.apple.com/itunes/download/win64" target="_blank" rel="noopener noreferrer">AppleのWeb版iTunes</a>とiCloud for Windowsもインストールしてください。iTunesはMicrosoft Store版ではなく、Apple公式サイトから入手するWeb版を使います。</p>
             <p>無料のApple Accountで利用できます。アカウント情報や確認コードはSideloadlyアプリ内だけで入力し、この配布サイトには入力しないでください。</p>
             <a href="https://sideloadly.io/faq" target="_blank" rel="noopener noreferrer">Windowsの前提ソフト・自動更新について（Sideloadly公式FAQ） <span aria-hidden="true">↗</span></a>
+            <details class="recovery">
+              <summary>Macで「開発元を確認できない」と表示された場合</summary>
+              <p>公式Sideloadlyサイトからダウンロードしたアプリに「開発元を確認できない」または「Appleで悪質ソフトウェアか確認できない」と表示された場合に限り、macOSの設定から個別に開けます。</p>
+              <ul>
+                <li>新しいmacOS：「Appleメニュー」→「システム設定」→「プライバシーとセキュリティ」→下へスクロールして「このまま開く」を選びます。</li>
+                <li>以前のmacOS：「Appleメニュー」→「システム環境設定」→「セキュリティとプライバシー」→「一般」→「このまま開く」を選びます。</li>
+              </ul>
+              <p>設定の変更でロック解除や認証を求められた場合は、Macの案内に従います。「悪質なソフトウェアが検出された」「コンピュータに損害を与える可能性がある」と表示された場合は開かず、保護機能も無効にしないでください。</p>
+              <a href="https://support.apple.com/ja-jp/102445" target="_blank" rel="noopener noreferrer">Macでアプリを安全に開く方法（Apple公式） <span aria-hidden="true">↗</span></a>
+            </details>
           </div>
         </li>
         <li class="guide-step">
@@ -79,8 +89,15 @@
         </li>
         <li class="guide-step">
           <div class="guide-number" aria-hidden="true">03</div>
-          <div><h3>Sideloadlyからインストールする</h3>
-            <p>Sideloadlyで接続したiPhoneを選び、ダウンロードしたIPAをウィンドウへドラッグします。Apple Accountを入力して「Start」を押し、署名とインストールを待ちます。初回はApple Accountの確認コードを求められることがあります。入力はSideloadly内で行ってください。</p>
+          <div><h3>SideloadlyからインストールしてApple Accountで認証する</h3>
+            <ol>
+              <li>Sideloadlyで接続したiPhoneを選びます。「Advanced Options」が開いていたら閉じ、初期設定のままにします。</li>
+              <li>このページからゲームのIPAをPCに保存します。圧縮ファイルの展開は不要です。Sideloadly左上のIPAアイコンへファイルをドラッグし、IPAのファイル名が表示されたことを確認します。「&lt;none&gt;」と表示されている場合は、まだIPAが選ばれていません。</li>
+              <li><strong>Apple IDを入力して認証する：</strong>Apple ID欄には、普段iPhoneで使っているApple Accountのメールアドレスを入力します。確認したい場合は、iPhoneの「設定」最上部にある自分の名前を開きます。これはSideloadlyへの新規登録やゲーム用アカウント作成ではありません。</li>
+              <li>Apple Accountを入力して「Start」を押すと、Apple Accountのパスワード入力が求められます。MacのログインパスワードやiPhoneのパスコードではなく、Apple AccountのパスワードをSideloadlyの入力画面に入力します。</li>
+              <li>Appleの2ファクタ認証コードを求められた場合は、信頼済みApple端末または登録済み電話番号に届くコードを画面の案内に従って入力します。毎回コードを求められるとは限りません。パスワードやコードはこのサイトやチャットには入力しないでください。</li>
+              <li>Sideloadlyに完了表示が出たら、iPhoneでゲームを開きます。無料Apple Accountで利用でき、有料Apple Developer登録やアプリ用パスワードは必要ありません。</li>
+            </ol>
             <p>インストール後、iPhoneの「設定」→「一般」→「VPNとデバイス管理」で開発者Appを信頼します。iOSが「開発者モード」を求めた場合は、「設定」→「プライバシーとセキュリティ」からオンにして再起動し、起動後の確認を承認してください。表示される項目名はiOSのバージョンで異なる場合があります。</p>
           </div>
         </li>
