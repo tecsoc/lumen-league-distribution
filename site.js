@@ -15,7 +15,7 @@ function enableCopy(buttonId, statusId, value, label, fallback) {
 
 enableCopy("copy-hash", "copy-status", document.getElementById("sha-value")?.textContent.trim(),
   "SHA-256", "SHA-256を選択してコピーしてください。");
-enableCopy("copy-url", "url-status", new URL("iphone.html", window.location.href).href,
+enableCopy("copy-url", "url-status", document.querySelector('.switcher a[aria-current="page"]')?.href,
   "このページのURL", "アドレスバーからURLをコピーしてください。");
 
 // Bookmarks from the original single-page site may point inside a disclosure.
@@ -25,6 +25,7 @@ const iphoneFragments = new Set([
 ]);
 const devicePages = new Map([
   ["iphone", "iphone.html"], ["ios", "iphone.html"], ["android", "android.html"],
+  ["android-download", "android.html#download"],
   ["install-android", "android.html#install"], ["update-android", "android.html#update"],
 ]);
 

@@ -1,12 +1,32 @@
 {
-  "version": "3.0.0",
-  "build": 4,
-  "date": "2026-12-17T00:19:47Z",
+  "version": "5.6.1",
+  "build": 30,
+  "date": "2026-12-30T11:10:11Z",
   "filename": "LumenLeague.ipa",
-  "download_url": "https://github.com/tecsoc/lumen-league-distribution/releases/download/v3.0.0/LumenLeague.ipa",
-  "size": 36435656,
-  "sha256": "5ea3d34df6d8a25884665185e5ec49f172b05f8da95da1d5bdcd1110765543d7",
+  "download_url": "https://github.com/tecsoc/lumen-league-distribution/releases/download/v5.6.1/LumenLeague.ipa",
+  "size": 86268198,
+  "sha256": "871bfe7e9fc31022ea744f5a3c06ba5177e609572d215299f5ca533f635d55fe",
   "bundle_identifier": "jp.tecsoc.lumenleague",
   "minimum_ios_version": "17.0",
-  "source_sha": "07271008c929d9c9d43a7f0bf7b463e0bac46946"
+  "source_sha": "f825c5238b4cdae5efeedc1d17879da3b15f8381",
+  "android": {
+    "status": "released",
+    "download_url": "https://github.com/tecsoc/lumen-league-distribution/releases/download/v5.6.1/LumenLeague.apk",
+    "platform": "android",
+    "package_identifier": "jp.tecsoc.lumenleague",
+    "version": "5.6.1",
+    "build": 30,
+    "version_code": 50601030,
+    "source_sha": "f825c5238b4cdae5efeedc1d17879da3b15f8381",
+    "channel": "stable",
+    "sha256": "f8aa6660135905e460ce0f0ab9dbd5e5c2441bd35201ef8a4495f51f56150024",
+    "size": 110296802,
+    "min_sdk": 24,
+    "target_sdk": 36,
+    "abis": [
+      "arm64-v8a",
+      "x86_64"
+    ],
+    "certificate_sha256": "4461beefe1d5b56d69e6391ddae502eac81d2df9ac69c1197a3ec14f060a6e29"
+  }
 }

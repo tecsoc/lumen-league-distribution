@@ -126,7 +126,13 @@ a:hover { text-decoration-thickness: 2px; }
   -webkit-text-stroke: .018em;
   text-shadow: 0 .055em 0 #763904, 0 .09em 0 var(--navy);
 }
-.brand-art { display: block; width: min(76%, 23rem); height: auto; filter: drop-shadow(0 4px 0 #071d484a); }
+.brand-art {
+  display: block;
+  width: min(76%, 23rem);
+  height: auto;
+  aspect-ratio: auto 2 / 1;
+  filter: drop-shadow(0 4px 0 #071d484a);
+}
 .intro { margin-top: 1rem; font-weight: 600; color: #ddf2ff; font-size: clamp(.92rem, 1.34vw, 1.06rem); }
 .choice h1 { font-size: clamp(2rem, 3.35vw, 2.7rem); margin-block: 2.7rem 1rem; }
 .devices { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
