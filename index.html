@@ -3,140 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101e32">
-  <meta name="description" content="Lumen League iPhone版のダウンロード。オフラインで遊べる5対5 MOBA。">
+  <meta name="theme-color" content="#0b1e40">
+  <meta name="application-name" content="Lumen League">
+  <meta name="description" content="Lumen League はオフラインで遊べる5対5のチームバトル。iPhone版とAndroid版の配布状況とセットアップ手順を確認できます。">
   <title>Lumen League — ダウンロード</title>
   <link rel="icon" href="icon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="styles.css?v=devices1">
+  <script src="site.js?v=devices1" defer></script>
 </head>
-<body>
+<body class="home" id="top">
   <a class="skip-link" href="#main">本文へ移動</a>
-  <header class="topbar">
-    <a class="wordmark" href="#top" aria-label="Lumen League ダウンロードトップ">
-      <span class="mark" aria-hidden="true">L</span><span>LUMEN <b>LEAGUE</b></span>
+  <header class="masthead">
+    <a class="home-link" href="#top">
+      <img class="mark" src="icon.png" width="36" height="36" alt="">セットアップガイド
     </a>
-    <nav aria-label="ページ内ナビゲーション">
-      <a href="#download">ダウンロード</a>
-      <a href="#install">インストール方法</a>
-    </nav>
+    <a class="release-link" href="https://github.com/tecsoc/lumen-league-distribution/releases" target="_blank" rel="noopener noreferrer">リリース一覧 <span aria-hidden="true">↗</span></a>
   </header>
 
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> OFFLINE · 5 VS 5 · iPHONE</p>
-        <h1 id="page-title">戦場は、<br><span>いつでもここに。</span></h1>
-        <p class="intro">仲間はCPU、戦いは本格派。通信なしで遊べる、オリジナルの5対5 MOBA。</p>
-        <a class="button button-primary" href="https://github.com/tecsoc/lumen-league-distribution/releases/download/v3.0.0/LumenLeague.ipa" target="_blank" rel="noopener noreferrer" id="download" download>IPAをダウンロード <span aria-hidden="true">↓</span></a>
-        <p class="tiny-note">日本向けの初回導入はMacまたはWindowsのPCで行います。PCでこのページを開き、SideloadlyでIPAをインストールしてください。</p>
-        <a class="store-link" href="#sidestore-guide">SideStoreを設定済みの方はこちら</a>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="crest"><span>LL</span><i></i></div>
-        <span class="spark spark-a">✳</span><span class="spark spark-b">✦</span>
-        <span class="art-label">NO SIGNAL<br>NO PROBLEM</span>
-      </div>
-    </section>
-
-    <section class="release-card" aria-labelledby="release-title">
-      <div class="release-head">
-        <div><p class="eyebrow">LATEST RELEASE</p><h2 id="release-title">iPhone版 <span>v3.0.0</span></h2></div>
-        <span class="build-tag">BUILD 4</span>
-      </div>
-      <dl class="release-meta">
-        <div><dt>公開日</dt><dd>2026-12-17</dd></div>
-        <div><dt>ファイルサイズ</dt><dd>34.7 MB</dd></div>
-        <div><dt>対応OS</dt><dd>iOS 17.0 以降</dd></div>
-      </dl>
-      <div class="hash-row">
-        <div><span class="hash-label">SHA-256</span><code id="sha-value">5ea3d34df6d8a25884665185e5ec49f172b05f8da95da1d5bdcd1110765543d7</code></div>
-        <button type="button" id="copy-hash" class="copy-button" aria-label="SHA-256をコピー">コピー</button>
-      </div>
-      <p class="copy-status" id="copy-status" aria-live="polite"></p>
-      <p class="verify-note">ダウンロード後、必要に応じて上のSHA-256値でファイルを確認できます。</p>
-    </section>
-
-    <section class="install-section" id="install" aria-labelledby="install-title">
-      <div class="section-heading"><p class="eyebrow">GETTING STARTED</p><h2 id="install-title">PCからiPhoneへ。更新もこの手順で。</h2><p class="section-intro">iPhoneへの初回導入と7日ごとの署名更新にはMacまたはWindowsのPCを使います。SideloadlyはiOS 26でも利用できます。ゲームの対応OSは上の「対応OS」欄をご確認ください。Apple Accountの国・地域を変更したり、VPNアプリを用意したりする必要はありません。</p><p><a href="#update">インストール済みの方は更新手順へ</a></p></div>
-
-      <ol class="guide-steps">
-        <li class="guide-step">
-          <div class="guide-number" aria-hidden="true">01</div>
-          <div><h3>公式サイトからSideloadlyをPCに入れる</h3>
-            <p><a href="https://sideloadly.io/" target="_blank" rel="noopener noreferrer">Sideloadly公式サイト</a>から、無料のMacまたはWindows用アプリをダウンロードしてインストールします。Windowsでは、公式案内に従って<a href="https://www.apple.com/itunes/download/win64" target="_blank" rel="noopener noreferrer">AppleのWeb版iTunes</a>とiCloud for Windowsもインストールしてください。iTunesはMicrosoft Store版ではなく、Apple公式サイトから入手するWeb版を使います。</p>
-            <p>無料のApple Accountで利用できます。アカウント情報や確認コードはSideloadlyアプリ内だけで入力し、この配布サイトには入力しないでください。</p>
-            <a href="https://sideloadly.io/faq" target="_blank" rel="noopener noreferrer">Windowsの前提ソフト・自動更新について（Sideloadly公式FAQ） <span aria-hidden="true">↗</span></a>
-            <details class="recovery">
-              <summary>Macで「開発元を確認できない」と表示された場合</summary>
-              <p>公式Sideloadlyサイトからダウンロードしたアプリに「開発元を確認できない」または「Appleで悪質ソフトウェアか確認できない」と表示された場合に限り、macOSの設定から個別に開けます。</p>
-              <ul>
-                <li>新しいmacOS：「Appleメニュー」→「システム設定」→「プライバシーとセキュリティ」→下へスクロールして「このまま開く」を選びます。</li>
-                <li>以前のmacOS：「Appleメニュー」→「システム環境設定」→「セキュリティとプライバシー」→「一般」→「このまま開く」を選びます。</li>
-              </ul>
-              <p>設定の変更でロック解除や認証を求められた場合は、Macの案内に従います。「悪質なソフトウェアが検出された」「コンピュータに損害を与える可能性がある」と表示された場合は開かず、保護機能も無効にしないでください。</p>
-              <a href="https://support.apple.com/ja-jp/102445" target="_blank" rel="noopener noreferrer">Macでアプリを安全に開く方法（Apple公式） <span aria-hidden="true">↗</span></a>
-            </details>
-          </div>
-        </li>
-        <li class="guide-step">
-          <div class="guide-number" aria-hidden="true">02</div>
-          <div><h3>iPhoneを接続してIPAを用意する</h3>
-            <p>iPhoneのロックを解除してUSBケーブルでPCにつなぎます。「このコンピュータを信頼」と表示されたら「信頼」をタップし、パスコードを入力してください。</p>
-            <p>このページ上部の「IPAをダウンロード」からゲームのIPAをPCに保存します。圧縮ファイルの展開は不要です。</p>
-          </div>
-        </li>
-        <li class="guide-step">
-          <div class="guide-number" aria-hidden="true">03</div>
-          <div><h3>SideloadlyからインストールしてApple Accountで認証する</h3>
-            <ol>
-              <li>Sideloadlyで接続したiPhoneを選びます。「Advanced Options」が開いていたら閉じ、初期設定のままにします。</li>
-              <li>このページからゲームのIPAをPCに保存します。圧縮ファイルの展開は不要です。Sideloadly左上のIPAアイコンへファイルをドラッグし、IPAのファイル名が表示されたことを確認します。「&lt;none&gt;」と表示されている場合は、まだIPAが選ばれていません。</li>
-              <li><strong>Apple IDを入力して認証する：</strong>Apple ID欄には、普段iPhoneで使っているApple Accountのメールアドレスを入力します。確認したい場合は、iPhoneの「設定」最上部にある自分の名前を開きます。これはSideloadlyへの新規登録やゲーム用アカウント作成ではありません。</li>
-              <li>Apple Accountを入力して「Start」を押すと、Apple Accountのパスワード入力が求められます。MacのログインパスワードやiPhoneのパスコードではなく、Apple AccountのパスワードをSideloadlyの入力画面に入力します。</li>
-              <li>Appleの2ファクタ認証コードを求められた場合は、信頼済みApple端末または登録済み電話番号に届くコードを画面の案内に従って入力します。毎回コードを求められるとは限りません。パスワードやコードはこのサイトやチャットには入力しないでください。</li>
-              <li>Sideloadlyに完了表示が出たら、iPhoneでゲームを開きます。無料Apple Accountで利用でき、有料Apple Developer登録やアプリ用パスワードは必要ありません。</li>
-            </ol>
-            <p>インストール後、iPhoneの「設定」→「一般」→「VPNとデバイス管理」で開発者Appを信頼します。iOSが「開発者モード」を求めた場合は、「設定」→「プライバシーとセキュリティ」からオンにして再起動し、起動後の確認を承認してください。表示される項目名はiOSのバージョンで異なる場合があります。</p>
-          </div>
-        </li>
-      </ol>
-
-      <div class="update-panel" id="update" aria-labelledby="update-title">
-        <p class="eyebrow">TWO DIFFERENT UPDATES</p><h3 id="update-title">ゲーム更新と7日ごとの署名更新</h3>
-        <div class="update-grid">
-          <div><h4>新しいゲーム版を入れる</h4><p>上部から新しいIPAをダウンロードし、Sideloadlyで接続したiPhoneへインストールします。更新通知はこの配布ページを開くだけで、自動インストールはしません。通知をiPhoneで開いた場合は、同じページをMacまたはWindowsのPCで開いてIPAを保存してください。</p>
-            <ol class="update-steps">
-              <li>iPhoneのロックを解除し、USBでPCに接続します。「このコンピュータを信頼」と表示された場合は「信頼」をタップします。</li>
-              <li>Sideloadlyで接続したiPhoneを選び、上部から新しいIPAをダウンロードします。</li>
-              <li>SideloadlyのIPA欄に新しいIPAを読み込み、ファイル名を確認します。</li>
-              <li>同じApple Account・同じアプリ（bundle ID）のまま「Start」を押します。パスワードや確認コードを求められた場合は、初回と同じ手順で入力します。</li>
-              <li>Sideloadlyに完了表示が出たら、iPhoneでゲームを開きます。新しいIPAで既存アプリを上書き更新すれば、ゲームデータを引き継げます。</li>
-            </ol>
-            <p>更新時にアプリをアンインストールしたり、アプリ内データを消去したりしないでください。署名やアプリが一致しないなどのエラーが出た場合は、削除で解決しようとせず、そのまま中止してください。</p>
-          </div>
-          <div><h4>7日ごとに署名を更新する</h4><p>無料Apple Accountの署名は通常7日で期限切れになります。SideloadlyのAutomatic Refreshを有効にし、自動更新用daemonをPCに入れて起動してください。初回はUSBでiPhoneを接続し、MacはFinderの「Wi-Fi経由でこのiPhoneを表示」を、WindowsはiTunesの端末画面の「Wi-Fi経由でこのiPhoneと同期」を有効にします。PCをスリープさせずdaemonを起動しておき、PCとiPhoneが同じWi-Fiにつながっている間に自動更新できます。</p><p>Wi-Fiで更新されない場合は、iPhoneのロックを解除してUSBでPCに接続し、Sideloadlyで同じApple Account・同じアプリの署名を更新してください。自動更新はPCの状態などにより行われない場合があります。</p></div>
-        </div>
-      </div>
-
-      <details class="recovery sidestore-guide" id="sidestore-guide">
-        <summary>SideStoreをすでに設定済みの方はこちら</summary>
-        <p>既存のSideStoreユーザーは、下の配布ソースを追加してゲームをインストール・更新できます。初回設定がまだの場合は、上のSideloadly手順を使ってください。</p>
-        <p><a href="sidestore://source?url=https%3A%2F%2Ftecsoc.github.io%2Flumen-league-distribution%2Fsource.json">SideStoreに配布ソースを追加する <span aria-hidden="true">↗</span></a>　SideStoreを設定済みのiPhoneで開いてください。</p>
-        <p>配布ソースを開けない場合は、このページからIPAをダウンロードし、SideStoreの「＋」から読み込みます。更新時は同じアプリの更新操作を使い、アプリを削除しないでください。</p>
-        <p><a href="sidestore://install?url=https%3A%2F%2Fgithub.com%2Ftecsoc%2Flumen-league-distribution%2Freleases%2Fdownload%2Fv3.0.0%2FLumenLeague.ipa">SideStoreからIPAを直接インストール</a></p>
-        <a href="https://docs.sidestore.io/docs/installation/install.html" target="_blank" rel="noopener noreferrer">SideStoreの公式インストール・更新案内 <span aria-hidden="true">↗</span></a>
-      </details>
-
-      <aside class="notice"><span class="notice-icon" aria-hidden="true">i</span><p>ゲーム本編はオフラインで遊べます。IPAのダウンロード、初回インストール、新しいゲーム版への更新にはインターネット接続が必要です。無料Apple Accountの署名を続ける場合は、PCから7日ごとの更新が必要です。</p></aside>
-    </section>
-
-    <section class="platform-card" aria-label="Android版の状況">
-      <span class="platform-icon" aria-hidden="true">A</span><div><h2>Android版</h2><p>準備中です。公開時はこちらでお知らせします。</p></div><span class="coming">COMING SOON</span>
-    </section>
+  <main class="arena" id="main">
+    <div class="squad" aria-hidden="true">
+      <svg class="field" viewBox="0 0 640 500" fill="none">
+        <defs>
+          <linearGradient id="grass" x2="0" y2="1">
+            <stop stop-color="#47e0cc" stop-opacity=".32"/>
+            <stop offset="1" stop-color="#47e0cc" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="trail" x1="0" y1="1" x2="1" y2="0">
+            <stop stop-color="#47e0cc" stop-opacity="0"/>
+            <stop offset=".55" stop-color="#47e0cc"/>
+            <stop offset="1" stop-color="#f2fffe"/>
+          </linearGradient>
+          <path id="star" d="M0-25Q3-3 20 0Q3 3 0 25Q-3 3-20 0Q-3-3 0-25Z"/>
+        </defs>
+        <ellipse cx="322" cy="377" rx="327" ry="105" fill="url(#grass)"/>
+        <g stroke="#8deee2" stroke-width="2">
+          <ellipse cx="322" cy="377" rx="327" ry="105" opacity=".43"/>
+          <ellipse cx="322" cy="377" rx="288" ry="88" opacity=".25"/>
+          <ellipse cx="322" cy="377" rx="137" ry="45" opacity=".33"/>
+          <path d="M-5 377H649M322 272V482" opacity=".25"/>
+        </g>
+        <path fill="url(#trail)" d="M-4 377C-24 248 387 23 573 75C426 14-61 239-4 377Z"/>
+        <path stroke="#d4fffa" stroke-width="2" stroke-dasharray="6 12" d="M45 219C150 110 405 11 547 61"/>
+        <path fill="#ffcd52" d="M103 143C336 59 713 218 621 333C735 204 336 44 103 143Z"/>
+        <use href="#star" fill="#ffcd52" transform="translate(124 113) rotate(12)"/>
+        <use href="#star" fill="#fff" transform="translate(153 91) scale(.5)"/>
+        <use href="#star" fill="#fff" transform="translate(550 143) rotate(10) scale(.8)"/>
+        <use href="#star" fill="#47e0cc" transform="translate(574 124) scale(.48)"/>
+        <path d="m35 181 9 23-12 5-7-26zm549 213 28 11-4 11-27-11z" fill="#ffcd52"/>
+        <path d="m213 48 6 17-9 5-8-17zm382 108 24-17 5 9-25 15z" fill="#47e0cc"/>
+      </svg>
+      <img class="knight" src="knight.png" width="512" height="512" alt="" fetchpriority="high">
+      <img class="archer" src="archer.png" width="512" height="512" alt="">
+      <img class="guardian" src="guardian.png" width="512" height="512" alt="">
+      <svg class="streak" viewBox="0 0 640 500" fill="none">
+        <path fill="#47e0cc" d="M-8 276C-30 398 329 539 592 417C347 560-52 406-8 276Z"/>
+        <path fill="#ffcd52" d="M345 466C497 450 616 396 659 327C633 396 497 459 345 466Z"/>
+        <use href="#star" fill="#fff" transform="translate(94 414) rotate(-12)"/>
+        <use href="#star" fill="#ffcd52" transform="translate(124 440) scale(.5)"/>
+        <use href="#star" fill="#fff" transform="translate(568 425) scale(.7)"/>
+      </svg>
+    </div>
+    <div class="choice">
+      <div class="brand"><span class="brand-title">Lumen League</span></div>
+      <p class="intro">オフラインで遊べる、5対5のチームバトル。</p>
+      <h1 id="page-title">どの端末で遊ぶ？</h1>
+      <nav class="devices" aria-label="端末別のセットアップ">
+        <a class="device iphone" href="iphone.html">
+          <svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor">
+            <path d="M21.9 1c.2 3.6-2.5 7.1-6 7.1C15.6 4.9 18.4 1.4 21.9 1ZM26.7 11.3c-5.1 3-4.8 10.3.9 12.5-1.4 3.6-4 7.1-6.4 7.1-2 0-3.1-1.2-5.5-1.2-2.6 0-3.6 1.2-5.5 1.2C6.6 30.9 2.4 23 2.4 17.5 2.4 12.5 5.7 8.4 10 8.4c2.1 0 4.3 1.4 5.7 1.4 1.3 0 3.6-1.6 6.2-1.5 2.2.1 3.9 1 4.8 3Z"/>
+          </svg>
+          <span>iPhone<small>PCでセットアップ</small></span>
+        </a>
+        <a class="device android" href="android.html">
+          <svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor">
+            <path d="M1 24a15 15 0 0 1 30 0Zm7.3-5a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0Zm12.4 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0Z" fill-rule="evenodd"/>
+            <path d="m6 5 4.5 8m15.5-8-4.5 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>Android<small>公開準備中・手順を見る</small></span>
+        </a>
+      </nav>
+    </div>
   </main>
-
-  <footer><a class="wordmark footer-mark" href="#top"><span class="mark" aria-hidden="true">L</span><span>LUMEN <b>LEAGUE</b></span></a><p>オフラインで、戦略を楽しもう。</p><a href="https://github.com/tecsoc/lumen-league-distribution/releases" target="_blank" rel="noopener noreferrer">リリース一覧</a></footer>
 </body>
 </html>
